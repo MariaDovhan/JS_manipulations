@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="./images/demo-picture-gradient.jpg">
+    <title>Назва</title>
+    <link rel="stylesheet" type="text/css" href="./styles/style.css">
+</head>
+<body>
+    <header id="start-of-page">
+        <div class="header-block">
+            <img class="logo" src="./images/demo-picture-gradient.jpg" alt="logo">
+            <h1 class="header-content logo-text">Назва</h1>
+        </div>
+        <nav class="header-block" id="nav-block">
+            <ul class="header-block" id="flex-nav">
+                <a href="./pages/page1.html" class="nav-link"><li class="header-content">Розділ 1</li></a>
+                <a href="./pages/page2.html" class="nav-link"><li class="header-content">Розділ 2</li></a>
+                <a href="./pages/page3.html" class="nav-link"><li class="header-content">Розділ 3</li></a>
+                <a href="./pages/page4.html" class="nav-link"><li class="header-content">Розділ 4</li></a>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="grid-layout">
+        <section id="grid-section-1">
+            <h2 class="section-header">Розділ 1</h2>
+            <p class="section-paragraph">Lorem ipsum dolor sit amet consectetur adipiscing elit vel porta rutrum commodo mauris, ullamcorper tempor praesent ultrices pretium sapien diam nascetur scelerisque nostra. Luctus nam magna inceptos ligula facilisi, montes hendrerit scelerisque ut vitae tempor, eros blandit rutrum dictumst. Ante quisque gravida dignissim at posuere tempus mi ligula, mauris tellus taciti accumsan dui suspendisse dictum, parturient litora interdum facilisi molestie praesent nostra.</p>
+            <p class="picture-container"><img class="section-picture" src="./images/demo-picture-gradient.jpg" alt="Картинка до розділу 1"></p>
+        </section>
+        <section id="grid-section-2">
+            <h2 class="section-header">Розділ 2</h2>
+            <p class="picture-container"><img class="section-picture" src="./images/demo-picture-gradient.jpg" alt="Картинка до розділу 1"></p>
+            <p class="section-paragraph">Lorem ipsum dolor sit amet consectetur, adipiscing elit fermentum porttitor, commodo nunc mollis taciti. Leo metus dapibus ullamcorper faucibus sem tincidunt neque taciti id ante, sociis suscipit fusce sapien habitant bibendum mus dictum parturient volutpat sagittis, morbi porttitor risus litora malesuada pretium ultrices varius in. Hac bibendum enim rutrum viverra diam montes non libero nascetur a, interdum in lacinia dictumst vestibulum sodales orci tortor leo, cursus condimentum dignissim mattis et vitae facilisi curae tempus. Senectus inceptos molestie penatibus non bibendum justo sapien, iaculis arcu mauris facilisi curae luctus torquent, suscipit augue est nisi nibh tellus.</p> 
+        </section>
+        <aside id="grid-aside-3">
+            <h2 class="aside-header">Розділ з додатковою інформацією</h2>
+            <p class="aside-paragraph">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <hr>
+        </aside>
+        <section id="grid-section-4">
+            <h2 class="section-header">Розділ 3</h2>
+            <p class="picture-container"><img class="section-picture" src="./images/demo-picture-gradient.jpg" alt="Картинка до розділу 1"></p>
+            <p class="section-paragraph">Lorem ipsum dolor sit amet consectetur adipiscing elit vel porta rutrum commodo mauris.</p> 
+            <form onsubmit="showSavedCookieDialog(); return false" id="number-input-form">
+                <input type="text" placeholder="Введіть число" id="natural-number-input">
+                <input type="submit" placeholder="Надіслати" id="natural-number-button">
+            </form>
+        </section>
+        <section id="grid-section-5">
+            <div id="select-block">
+                <label for="color-select">Оберіть колір тексту цього блоку</label>
+                <select id="color-select">
+                    <option value="#000">Чорний</option>
+                    <option value="#130361">Темно синій</option>
+                    <option value="#61d8f3">Блакитний</option>
+                    <option value="#f480bc">Рожевий</option>
+                </select>
+            </div>
+            <div id="for-text-change">
+                <h2 class="section-header">Розділ 4</h2>
+                <p class="picture-container"><img class="section-picture" src="./images/demo-picture-gradient.jpg" alt="Картинка до розділу 1"></p>
+                <p class="section-paragraph">Lorem ipsum dolor sit amet consectetur adipiscing elit vel porta rutrum commodo mauris, ullamcorper tempor praesent ultrices pretium sapien diam nascetur scelerisque nostra. Luctus nam magna inceptos ligula facilisi,</p> 
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="copyright-block">
+            <p id="copyright">© 2025 Назва. Усі права захищено</p>
+        </div>
+        <a href="#start-of-page" id="return-up">Повернутися на початок</a>
+    </footer>
+    <script src="./scripts/script.js"></script>
+</body>
+</html>
